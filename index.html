@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Task Manager</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="tm-card">
+    <div class="tm-header">
+      <div>
+        <h1 class="tm-title">Task Manager</h1>
+        <p class="tm-subtitle">تسک‌هات رو اضافه کن، وضعیتشون رو عوض کن و روی کار مهم‌تر تمرکز کن.</p>
+      </div>
+    </div>
+
+    <!-- فرم اضافه‌کردن تسک -->
+    <form class="tm-form" id="task-form">
+      <input type="text" id="task-title" placeholder="مثلاً: تکمیل صفحه لاگین" autocomplete="off" required />
+      <select id="task-priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      <button type="submit">Add</button>
+    </form>
+
+    <!-- فیلتر وضعیت -->
+    <div class="tm-filters">
+      <button type="button" class="tm-filter-btn active" data-filter="all">All</button>
+      <button type="button" class="tm-filter-btn" data-filter="todo">To Do</button>
+      <button type="button" class="tm-filter-btn" data-filter="doing">Doing</button>
+      <button type="button" class="tm-filter-btn" data-filter="done">Done</button>
+    </div>
+
+    <!-- لیست تسک‌ها -->
+    <div id="tasks-container" class="tm-list"></div>
+    <p id="empty-state" class="tm-empty">هنوز هیچ تسکی ثبت نشده.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
